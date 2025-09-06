@@ -1,0 +1,7 @@
+/.env
+/chat_checkpoints.db
+/chat_checkpoints.db-shm
+/chat_checkpoints.db-wal
+/chat_checkpoints.db-x-writes-3-value.bin
+/graph.png
+/venv
