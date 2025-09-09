@@ -17,11 +17,11 @@ async function SignUp(e){
         alert("user already exists please try to sign in")
         return
     }
-    window.location.href = `../MainChat/chat.html?id=${ID}`
+    window.location.href = `ChatPage.html?id=${ID}`
 }
 async function createUser(Name,email,password,balance){
     try{
-        const response = await axios.post("http://127.0.0.1:5000/SignUp", {
+        const response = await axios.post("https://5000-dep-01k4fnerr8e8e407ypdqeszbjf-d.cloudspaces.litng.ai/SignUp", {
       Name:Name,
       Email:email,
       Password:password,

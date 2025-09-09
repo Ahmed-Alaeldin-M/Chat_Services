@@ -14,11 +14,11 @@ async function SignIn(e){
         alert("wrong email or password please try again")
         return
     }
-    window.location.href = `../MainChat/chat.html?id=${ID}`
+    window.location.href = `ChatPage.html?id=${ID}`
 }
 async function FindUser(email,password){
     try{
-        const response = await axios.post("http://127.0.0.1:5000/SignIn", {
+        const response = await axios.post("https://5000-dep-01k4fnerr8e8e407ypdqeszbjf-d.cloudspaces.litng.ai/SignIn", {
       Email:email,
       Password:password,
     });

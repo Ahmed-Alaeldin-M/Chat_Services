@@ -86,7 +86,7 @@ async function sendmsgA(msg,id) {
 
   try {
     console.log("here")
-    const response = await axios.post("http://127.0.0.1:5000/ChatAPI", {
+    const response = await axios.post("https://5000-dep-01k4fnerr8e8e407ypdqeszbjf-d.cloudspaces.litng.ai/ChatAPI", {
       userid:id,
       msg:msg,
       firstmessage:true
